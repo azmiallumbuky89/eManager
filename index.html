@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Garuda Arena — Manajer Sepak Bola 3D</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <button type="button" class="brand" id="btn-brand">Garuda Arena</button>
+      <nav class="nav-links" id="main-nav">
+        <button type="button" data-tab="HUB" class="nav-link active">Markas</button>
+        <button type="button" data-tab="SQUAD" class="nav-link">Skuad</button>
+        <button type="button" data-tab="PACKS" class="nav-link">Toko Pack</button>
+        <button type="button" data-tab="PLAY" class="nav-link">Tanding</button>
+      </nav>
+      <button type="button" class="btn-primary" id="btn-quick-match">Mainkan Laga</button>
+    </div>
+  </header>
+
+  <main class="container main-content" id="app-content"></main>
+
+  <div id="modal-root"></div>
+  <div id="match-root"></div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
